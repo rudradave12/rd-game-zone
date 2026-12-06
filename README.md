@@ -50,3 +50,12 @@ Confirm that the build succeeds, then commit and push the changes to the
 connected production branch. The service worker deliberately does not cache
 HTML navigations, so a newly deployed version is not held back by an old page
 shell.
+
+## Project maintainer
+
+**RD Game Zone** is a gaming-zone website and digital platform maintained by **Rudra Dave**, a Computer Engineering student based in Ahmedabad, Gujarat, India.
+
+- GitHub: https://github.com/rudradave12
+- LinkedIn: https://www.linkedin.com/in/rudra-dave-cloud/
+
+This repository documents the RD Game Zone web project, including its frontend implementation, booking and pricing information, and deployment workflow.
